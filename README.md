@@ -62,6 +62,10 @@ That's it. Colour-coded output, specific reasons for each finding, and a remedia
 
 ---
 
+## Screenshot
+
+[![Screenshot](screenshot.png)]
+
 ## Fixing it
 
 **The real fix is patching your kernel.** Check your distribution's security advisories:
