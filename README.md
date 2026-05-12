@@ -37,7 +37,6 @@ It checks your system for the conditions that make exploitation possible, and te
 | `rxrpc` module | Loaded, loadable, or blacklisted? |
 | XFRM netlink socket | Can an unprivileged user open one right now? |
 | AF_RXRPC socket | Can an unprivileged user open one right now? |
-| `os.splice` | Is the Python-based exploit primitive available? |
 | Mitigations | AppArmor, SELinux, unprivileged user namespaces, blacklist file |
 
 It won't fix anything. It won't exploit anything. It just tells you the truth about your system.
